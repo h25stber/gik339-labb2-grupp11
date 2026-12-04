@@ -44,7 +44,7 @@
             font-size: 16px;
         }
 
-        .form-row input[type="text"] {
+        .textfield {
             flex: 1;
             padding: 6px 10px;
             border: 1px solid #9ca3af;
@@ -52,12 +52,12 @@
             font-size: 16px;
         }
 
-        .form-row input[type="checkbox"] {
+        .checkbox {
             width: 18px;
             height: 18px;
         }
 
-        button {
+        #removeBtn {
             padding: 6px 20px;
             font-size: 16px;
             cursor: pointer;
@@ -68,7 +68,7 @@
             margin-bottom: 20px;
         }
 
-        button:hover {
+        #removeBtn:hover {
             background-color: #d1d5db;
         }
 
@@ -82,31 +82,34 @@
 </head>
 <body>
 
-<!-- Huvudrubrik -->
+
 <h1>Labb 2 - Grupp 11</h1>
 
-<!-- Vit/grå ruta som omsluter formuläret -->
 <div class="container">
 
+    <!-- element 1 -->
     <div class="form-row">
         <label for="color">Färg</label>
-        <input type="text" id="color" name="color">
+        <input type="text" name="color" id="color" class="textfield">
     </div>
 
+    <!-- element 2 -->
     <div class="form-row">
         <label for="content">Innehåll</label>
-        <input type="text" id="content" name="content">
+        <input type="text" name="content" id="content" class="textfield">
     </div>
 
+    <!-- element 3 -->
     <div class="form-row">
         <label for="divStyle">Stil på box</label>
-        <input type="checkbox" id="divStyle" name="divStyle">
+        <input type="checkbox" name="divStyle" id="divStyle" class="checkbox">
     </div>
 
-    <button type="button" id="removeBtn">Ta bort</button>
+    <!-- Button element -->
+    <button type="button" id="removeBtn" class="btn">Ta bort</button>
 
-    <!-- Div som ska jag fyller med javascript senare -->
-    <div id="outputBox"></div>
+    <!-- tom div-element -->
+    <div id="outputBox" class="output-div"></div>
 
 </div>
 
