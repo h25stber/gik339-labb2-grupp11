@@ -1,0 +1,114 @@
+﻿<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Labb 2 - Grupp 11</title>
+    <style>
+        body {
+            background-color: #1f293a;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 40px;
+            margin: 0;
+        }
+
+        h1 {
+            font-weight: normal;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            background-color: #e5e7eb;
+            color: #1f293a;
+            padding: 30px;
+            border-radius: 8px;
+            width: 500px;
+            max-width: 90%;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .form-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .form-row label {
+            width: 180px;
+            font-size: 16px;
+        }
+
+        .form-row input[type="text"] {
+            flex: 1;
+            padding: 6px 10px;
+            border: 1px solid #9ca3af;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        .form-row input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+        }
+
+        button {
+            padding: 6px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: 1px solid #6b7280;
+            border-radius: 4px;
+            background-color: #f3f4f6;
+            margin-top: 5px;
+            margin-bottom: 20px;
+        }
+
+        button:hover {
+            background-color: #d1d5db;
+        }
+
+        #outputBox {
+            border: 1px solid #6b7280;
+            padding: 10px;
+            min-height: 20px;
+            background-color: #e5e7eb;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Huvudrubrik -->
+<h1>Labb 2 - Grupp 11</h1>
+
+<!-- Vit/grå ruta som omsluter formuläret -->
+<div class="container">
+
+    <div class="form-row">
+        <label for="color">Färg</label>
+        <input type="text" id="color" name="color">
+    </div>
+
+    <div class="form-row">
+        <label for="content">Innehåll</label>
+        <input type="text" id="content" name="content">
+    </div>
+
+    <div class="form-row">
+        <label for="divStyle">Stil på box</label>
+        <input type="checkbox" id="divStyle" name="divStyle">
+    </div>
+
+    <button type="button" id="removeBtn">Ta bort</button>
+
+    <!-- Div som ska jag fyller med javascript senare -->
+    <div id="outputBox"></div>
+
+</div>
+
+</body>
+</html>
